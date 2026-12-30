@@ -28,7 +28,7 @@ O estudo investiga a extração da fibroína da seda de *Bombyx mori* livre de L
 
 ## Dados brutos (Zenodo)
 Os dados brutos (arquivos de potenciostato, XPS, AFM, FTIR-ATR, UV-Vis e micrografias de MEV dos eletrodos antes e após ciclagem) estão arquivados permanentemente no Zenodo:
-* **DOI:** `<INSERIR_LINK_E_DOI_DO_ZENODO_AQUI>`
+* **DOI:** `https://doi.org/10.5281/zenodo.25776642`
 
 ## Como reproduzir o ambiente
 ```bash
