@@ -36,7 +36,7 @@ pip install -r requirements.txt
 ```
 
 ## Como citar
-> PAZ, Adrian Lincoln; PEDROZA, Weigson Oleriano. *Avaliação da fibroína da seda de Bombyx mori como aditivo em células eletroquímicas*. Trabalho de Conclusão de Curso — Ilum Escola de Ciência, CNPEM, 2026. Repositório de dados e código: `<INSERIR_DOI_ZENODO>`.
+> PAZ, Adrian Lincoln; PEDROZA, Weigson Oleriano. *Avaliação da fibroína da seda de Bombyx mori como aditivo em células eletroquímicas*. Trabalho de Conclusão de Curso — Ilum Escola de Ciência, CNPEM, 2026. Repositório de dados e código: `https://doi.org/10.5281/zenodo.25776642`.
 
 ## Licenças
 * **Código (`scripts/`):** Licença MIT.
