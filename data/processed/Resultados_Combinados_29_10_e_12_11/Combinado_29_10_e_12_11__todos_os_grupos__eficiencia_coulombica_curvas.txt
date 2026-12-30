@@ -1,0 +1,5 @@
+29_10 + 12_11 | todos os grupos | eficiência coulômbica
+  [29_10] 0 min / bateria 01: cor #1f77b4, marcador 'o', linha '-'
+  [29_10] GO / bateria 02: cor #ff7f0e, marcador 's', linha '-'
+  [12_11] 0 min / bateria 03: cor #1f77b4, marcador '^', linha '--'
+  [12_11] GO / bateria 03: cor #ff7f0e, marcador '^', linha '--'

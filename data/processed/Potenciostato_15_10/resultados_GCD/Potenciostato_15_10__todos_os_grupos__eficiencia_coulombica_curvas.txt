@@ -1,0 +1,5 @@
+Potenciostato_15_10 | todos os grupos | eficiência coulômbica
+  0 min / bateria 01: cor #1f77b4, marcador 'o', linha '-'
+  0 min / bateria 03: cor #1f77b4, marcador '^', linha '-'
+  GO / bateria 02: cor #ff7f0e, marcador 's', linha '-'
+  GO / bateria 03: cor #ff7f0e, marcador '^', linha '-'

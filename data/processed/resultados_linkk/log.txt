@@ -1,0 +1,99 @@
+[INFO] Potenciostato_15_10 | 0 min - estabilizado | bateria 01: Excel filtrado gerado ('potenciostato_15_10__0_min_estabilizado__bateria_01__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK Potenciostato_15_10 | 0 min - estabilizado | bateria 01: 39/39 pontos aprovados no Lin-KK (M=15, mu=0.63)
+[AVISO] Potenciostato_15_10 | 0 min - estabilizado | bateria 02: 3 arquivos .xlsx em C:\Users\adrian24009\OneDrive - ILUM ESCOLA DE CIÊNCIA\Área de Trabalho\TCC\Resultados Experimentais\Potenciostato_15_10\0 min\bateria 02\EIS; usando 'EIS_bateria02_0min.xlsx' (ordem alfabetica)
+[INFO] Potenciostato_15_10 | 0 min - estabilizado | bateria 02: Excel filtrado gerado ('potenciostato_15_10__0_min_estabilizado__bateria_02__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK Potenciostato_15_10 | 0 min - estabilizado | bateria 02: 4/39 pontos aprovados no Lin-KK (M=6, mu=-0.01)
+[INFO] Potenciostato_15_10 | 0 min - estabilizado | bateria 03: Excel filtrado gerado ('potenciostato_15_10__0_min_estabilizado__bateria_03__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK Potenciostato_15_10 | 0 min - estabilizado | bateria 03: 37/39 pontos aprovados no Lin-KK (M=14, mu=0.62)
+[INFO] Potenciostato_15_10 | 0 min - estabilizado | bateria 04: Excel filtrado gerado ('potenciostato_15_10__0_min_estabilizado__bateria_04__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK Potenciostato_15_10 | 0 min - estabilizado | bateria 04: 34/39 pontos aprovados no Lin-KK (M=12, mu=0.69)
+[INFO] Potenciostato_15_10 | GO | bateria 01: Excel filtrado gerado ('potenciostato_15_10__go__bateria_01__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK Potenciostato_15_10 | GO | bateria 01: 37/39 pontos aprovados no Lin-KK (M=13, mu=0.66)
+[INFO] Potenciostato_15_10 | GO | bateria 02: Excel filtrado gerado ('potenciostato_15_10__go__bateria_02__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK Potenciostato_15_10 | GO | bateria 02: 39/39 pontos aprovados no Lin-KK (M=14, mu=0.60)
+[INFO] Potenciostato_15_10 | GO | bateria 03: Excel filtrado gerado ('potenciostato_15_10__go__bateria_03__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK Potenciostato_15_10 | GO | bateria 03: 39/39 pontos aprovados no Lin-KK (M=14, mu=0.57)
+[ERRO] Potenciostato_15_10 | GO | bateria 04: pasta bateria 04/EIS nao encontrada em Potenciostato_15_10/GO
+[INFO] Potenciostato_15_10 | 1 h | bateria 01: Excel filtrado gerado ('potenciostato_15_10__1_h__bateria_01__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK Potenciostato_15_10 | 1 h | bateria 01: 38/39 pontos aprovados no Lin-KK (M=14, mu=0.66)
+[INFO] Potenciostato_15_10 | 1 h | bateria 02: Excel filtrado gerado ('potenciostato_15_10__1_h__bateria_02__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK Potenciostato_15_10 | 1 h | bateria 02: 27/39 pontos aprovados no Lin-KK (M=15, mu=0.53)
+[INFO] Potenciostato_15_10 | 1 h | bateria 03: Excel filtrado gerado ('potenciostato_15_10__1_h__bateria_03__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK Potenciostato_15_10 | 1 h | bateria 03: 37/39 pontos aprovados no Lin-KK (M=14, mu=0.70)
+[ERRO] Potenciostato_15_10 | 1 h | bateria 04: pasta bateria 04/EIS nao encontrada em Potenciostato_15_10/1 h
+[INFO] Potenciostato_15_10 | 30 min | bateria 01: Excel filtrado gerado ('potenciostato_15_10__30_min__bateria_01__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK Potenciostato_15_10 | 30 min | bateria 01: 11/39 pontos aprovados no Lin-KK (M=14, mu=0.59)
+[INFO] Potenciostato_15_10 | 30 min | bateria 02: Excel filtrado gerado ('potenciostato_15_10__30_min__bateria_02__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK Potenciostato_15_10 | 30 min | bateria 02: 9/39 pontos aprovados no Lin-KK (M=13, mu=0.68)
+[INFO] Potenciostato_15_10 | 30 min | bateria 03: Excel filtrado gerado ('potenciostato_15_10__30_min__bateria_03__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK Potenciostato_15_10 | 30 min | bateria 03: 7/39 pontos aprovados no Lin-KK (M=13, mu=0.69)
+[ERRO] Potenciostato_15_10 | 30 min | bateria 04: pasta bateria 04/EIS nao encontrada em Potenciostato_15_10/30 min
+[INFO] Potenciostato_29_10 | 0 min - estabilizado | bateria 01: Excel filtrado gerado ('potenciostato_29_10__0_min_estabilizado__bateria_01__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK Potenciostato_29_10 | 0 min - estabilizado | bateria 01: 39/39 pontos aprovados no Lin-KK (M=16, mu=0.65)
+[ERRO] Potenciostato_29_10 | 0 min - estabilizado | bateria 02: pasta bateria 02/EIS nao encontrada em Potenciostato_29_10/0 min - estabilizado
+[ERRO] Potenciostato_29_10 | 0 min - estabilizado | bateria 03: pasta bateria 03/EIS nao encontrada em Potenciostato_29_10/0 min - estabilizado
+[ERRO] Potenciostato_29_10 | 0 min - estabilizado | bateria 04: pasta bateria 04/EIS nao encontrada em Potenciostato_29_10/0 min - estabilizado
+[ERRO] Potenciostato_29_10 | GO | bateria 01: pasta bateria 01/EIS nao encontrada em Potenciostato_29_10/GO
+[INFO] Potenciostato_29_10 | GO | bateria 02: Excel filtrado gerado ('potenciostato_29_10__go__bateria_02__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK Potenciostato_29_10 | GO | bateria 02: 39/39 pontos aprovados no Lin-KK (M=15, mu=0.63)
+[ERRO] Potenciostato_29_10 | GO | bateria 03: pasta bateria 03/EIS nao encontrada em Potenciostato_29_10/GO
+[ERRO] Potenciostato_29_10 | GO | bateria 04: pasta bateria 04/EIS nao encontrada em Potenciostato_29_10/GO
+[ERRO] Potenciostato_29_10 | 1 h | bateria 01: pasta de grupo nao encontrada em Potenciostato_29_10: '1 h'
+[ERRO] Potenciostato_29_10 | 1 h | bateria 02: pasta de grupo nao encontrada em Potenciostato_29_10: '1 h'
+[ERRO] Potenciostato_29_10 | 1 h | bateria 03: pasta de grupo nao encontrada em Potenciostato_29_10: '1 h'
+[ERRO] Potenciostato_29_10 | 1 h | bateria 04: pasta de grupo nao encontrada em Potenciostato_29_10: '1 h'
+[ERRO] Potenciostato_29_10 | 30 min | bateria 01: pasta de grupo nao encontrada em Potenciostato_29_10: '30 min'
+[ERRO] Potenciostato_29_10 | 30 min | bateria 02: pasta de grupo nao encontrada em Potenciostato_29_10: '30 min'
+[ERRO] Potenciostato_29_10 | 30 min | bateria 03: pasta de grupo nao encontrada em Potenciostato_29_10: '30 min'
+[ERRO] Potenciostato_29_10 | 30 min | bateria 04: pasta de grupo nao encontrada em Potenciostato_29_10: '30 min'
+[ERRO] Potenciostato_12_11 | 0 min - estabilizado | bateria 01: pasta bateria 01/EIS nao encontrada em Potenciostato_12_11/0 min - estabilizado
+[ERRO] Potenciostato_12_11 | 0 min - estabilizado | bateria 02: pasta bateria 02/EIS nao encontrada em Potenciostato_12_11/0 min - estabilizado
+[INFO] Potenciostato_12_11 | 0 min - estabilizado | bateria 03: Excel filtrado gerado ('potenciostato_12_11__0_min_estabilizado__bateria_03__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK Potenciostato_12_11 | 0 min - estabilizado | bateria 03: 39/39 pontos aprovados no Lin-KK (M=15, mu=0.70)
+[ERRO] Potenciostato_12_11 | 0 min - estabilizado | bateria 04: pasta bateria 04/EIS nao encontrada em Potenciostato_12_11/0 min - estabilizado
+[ERRO] Potenciostato_12_11 | GO | bateria 01: pasta bateria 01/EIS nao encontrada em Potenciostato_12_11/GO
+[ERRO] Potenciostato_12_11 | GO | bateria 02: pasta bateria 02/EIS nao encontrada em Potenciostato_12_11/GO
+[INFO] Potenciostato_12_11 | GO | bateria 03: Excel filtrado gerado ('potenciostato_12_11__go__bateria_03__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK Potenciostato_12_11 | GO | bateria 03: 24/39 pontos aprovados no Lin-KK (M=12, mu=0.64)
+[ERRO] Potenciostato_12_11 | GO | bateria 04: pasta bateria 04/EIS nao encontrada em Potenciostato_12_11/GO
+[ERRO] Potenciostato_12_11 | 1 h | bateria 01: pasta de grupo nao encontrada em Potenciostato_12_11: '1 h'
+[ERRO] Potenciostato_12_11 | 1 h | bateria 02: pasta de grupo nao encontrada em Potenciostato_12_11: '1 h'
+[ERRO] Potenciostato_12_11 | 1 h | bateria 03: pasta de grupo nao encontrada em Potenciostato_12_11: '1 h'
+[ERRO] Potenciostato_12_11 | 1 h | bateria 04: pasta de grupo nao encontrada em Potenciostato_12_11: '1 h'
+[ERRO] Potenciostato_12_11 | 30 min | bateria 01: pasta de grupo nao encontrada em Potenciostato_12_11: '30 min'
+[ERRO] Potenciostato_12_11 | 30 min | bateria 02: pasta de grupo nao encontrada em Potenciostato_12_11: '30 min'
+[ERRO] Potenciostato_12_11 | 30 min | bateria 03: pasta de grupo nao encontrada em Potenciostato_12_11: '30 min'
+[ERRO] Potenciostato_12_11 | 30 min | bateria 04: pasta de grupo nao encontrada em Potenciostato_12_11: '30 min'
+[INFO] Sem fibroína | 0 min - estabilizado | bateria 02: 1 ponto(s) aprovado(s) isolado(s) removido(s) (1e+06 Hz).
+[INFO] Sem fibroína | 0 min - estabilizado | bateria 04: 1 ponto(s) aprovado(s) isolado(s) removido(s) (7.943e+05 Hz).
+[INFO] Sem fibroína | 1 h | bateria 02: 5 ponto(s) aprovado(s) isolado(s) removido(s) (1995 a 1585 Hz; 398.1 Hz; 251.2 a 199.5 Hz).
+[INFO] Sem fibroína | 1 h | bateria 03: 2 ponto(s) aprovado(s) isolado(s) removido(s) (251.2 a 199.5 Hz).
+[INFO] Sem fibroína | 30 min | bateria 01: 1 ponto(s) aprovado(s) isolado(s) removido(s) (199.5 Hz).
+[INFO] Sem fibroína | 30 min | bateria 02: 1 ponto(s) aprovado(s) isolado(s) removido(s) (199.5 Hz).
+[INFO] Sem fibroína | 30 min | bateria 03: 4 ponto(s) aprovado(s) isolado(s) removido(s) (1e+06 a 7.943e+05 Hz; 251.2 a 199.5 Hz).
+[OK] Par (15_10_vs_29_10) gerado: 0_min_estabilizado__bateria_01__nyquist_validado.png
+[OK] Par (15_10_vs_29_10) gerado: 0_min_estabilizado__bateria_02__nyquist_validado.png
+[OK] Par (15_10_vs_29_10) gerado: 0_min_estabilizado__bateria_03__nyquist_validado.png
+[OK] Par (15_10_vs_29_10) gerado: 0_min_estabilizado__bateria_04__nyquist_validado.png
+[OK] Par (15_10_vs_29_10) gerado: go__bateria_01__nyquist_validado.png
+[OK] Par (15_10_vs_29_10) gerado: go__bateria_02__nyquist_validado.png
+[OK] Par (15_10_vs_29_10) gerado: go__bateria_03__nyquist_validado.png
+[OK] Par (15_10_vs_29_10) gerado: 1_h__bateria_01__nyquist_validado.png
+[OK] Par (15_10_vs_29_10) gerado: 1_h__bateria_02__nyquist_validado.png
+[OK] Par (15_10_vs_29_10) gerado: 1_h__bateria_03__nyquist_validado.png
+[OK] Par (15_10_vs_29_10) gerado: 30_min__bateria_01__nyquist_validado.png
+[OK] Par (15_10_vs_29_10) gerado: 30_min__bateria_02__nyquist_validado.png
+[OK] Par (15_10_vs_29_10) gerado: 30_min__bateria_03__nyquist_validado.png
+[OK] Par (15_10_vs_12_11) gerado: 0_min_estabilizado__bateria_01__nyquist_validado.png
+[OK] Par (15_10_vs_12_11) gerado: 0_min_estabilizado__bateria_02__nyquist_validado.png
+[OK] Par (15_10_vs_12_11) gerado: 0_min_estabilizado__bateria_03__nyquist_validado.png
+[OK] Par (15_10_vs_12_11) gerado: 0_min_estabilizado__bateria_04__nyquist_validado.png
+[OK] Par (15_10_vs_12_11) gerado: go__bateria_01__nyquist_validado.png
+[OK] Par (15_10_vs_12_11) gerado: go__bateria_02__nyquist_validado.png
+[OK] Par (15_10_vs_12_11) gerado: go__bateria_03__nyquist_validado.png
+[OK] Par (15_10_vs_12_11) gerado: 1_h__bateria_01__nyquist_validado.png
+[OK] Par (15_10_vs_12_11) gerado: 1_h__bateria_02__nyquist_validado.png
+[OK] Par (15_10_vs_12_11) gerado: 1_h__bateria_03__nyquist_validado.png
+[OK] Par (15_10_vs_12_11) gerado: 30_min__bateria_01__nyquist_validado.png
+[OK] Par (15_10_vs_12_11) gerado: 30_min__bateria_02__nyquist_validado.png
+[OK] Par (15_10_vs_12_11) gerado: 30_min__bateria_03__nyquist_validado.png

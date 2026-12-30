@@ -1,0 +1,8 @@
+[INFO] 0 min / bateria 01: frequencia reconstruida (p = 10 pts/decada, 74 pontos, 1e+06 a 0.05012 Hz)
+[OK] Lin-KK 0 min / bateria 01: 19/74 pontos reprovados (M=21, mu=0.64)
+[INFO] GO / bateria 02: frequencia reconstruida (p = 10 pts/decada, 74 pontos, 1e+06 a 0.05012 Hz)
+[OK] Lin-KK GO / bateria 02: 10/74 pontos reprovados (M=16, mu=0.69)
+[ERRO] GO / bateria 03: pasta bateria/EIS nao encontrada
+[INFO] corte global (2 espectros): 0.3162 a 0.05012 Hz
+[OK] ajuste 0 min | bateria 01: Rs=50.4 Ω | R_ct=1.33e+03 Ω | C_dl=4.98e-06 F | α=0.41 | erro RMS=5.21 %
+[OK] ajuste GO | bateria 02: Rs=64.1 Ω | R_ct=2.5e+03 Ω | C_dl=5.21e-05 F | α=0.30 | erro RMS=6.63 %

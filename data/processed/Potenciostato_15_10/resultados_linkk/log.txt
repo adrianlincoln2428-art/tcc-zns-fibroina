@@ -1,0 +1,37 @@
+[INFO] 0 min / bateria 01: Excel filtrado gerado ('0_min__bateria_01__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK 0 min / bateria 01: 39/39 pontos aprovados no Lin-KK (M=15, mu=0.63)
+[AVISO] 0 min / bateria 02: 3 arquivos .xlsx em C:\Users\adrian24009\OneDrive - ILUM ESCOLA DE CIÊNCIA\Área de Trabalho\TCC\Resultados Experimentais\Potenciostato_15_10\0 min\bateria 02\EIS; usando 'EIS_bateria02_0min.xlsx' (ordem alfabetica)
+[INFO] 0 min / bateria 02: Excel filtrado gerado ('0_min__bateria_02__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK 0 min / bateria 02: 4/39 pontos aprovados no Lin-KK (M=6, mu=-0.01)
+[INFO] 0 min / bateria 03: Excel filtrado gerado ('0_min__bateria_03__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK 0 min / bateria 03: 37/39 pontos aprovados no Lin-KK (M=14, mu=0.62)
+[INFO] 0 min / bateria 04: Excel filtrado gerado ('0_min__bateria_04__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK 0 min / bateria 04: 34/39 pontos aprovados no Lin-KK (M=12, mu=0.69)
+[INFO] GO / bateria 01: Excel filtrado gerado ('go__bateria_01__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK GO / bateria 01: 37/39 pontos aprovados no Lin-KK (M=13, mu=0.66)
+[INFO] GO / bateria 02: Excel filtrado gerado ('go__bateria_02__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK GO / bateria 02: 39/39 pontos aprovados no Lin-KK (M=14, mu=0.60)
+[INFO] GO / bateria 03: Excel filtrado gerado ('go__bateria_03__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK GO / bateria 03: 39/39 pontos aprovados no Lin-KK (M=14, mu=0.57)
+[ERRO] GO / bateria 04: pasta bateria/EIS nao encontrada
+[INFO] 1 h / bateria 01: Excel filtrado gerado ('1_h__bateria_01__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK 1 h / bateria 01: 38/39 pontos aprovados no Lin-KK (M=14, mu=0.66)
+[INFO] 1 h / bateria 02: Excel filtrado gerado ('1_h__bateria_02__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK 1 h / bateria 02: 27/39 pontos aprovados no Lin-KK (M=15, mu=0.53)
+[INFO] 1 h / bateria 03: Excel filtrado gerado ('1_h__bateria_03__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK 1 h / bateria 03: 37/39 pontos aprovados no Lin-KK (M=14, mu=0.70)
+[ERRO] 1 h / bateria 04: pasta bateria/EIS nao encontrada
+[INFO] 30 min / bateria 01: Excel filtrado gerado ('30_min__bateria_01__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK 30 min / bateria 01: 11/39 pontos aprovados no Lin-KK (M=14, mu=0.59)
+[INFO] 30 min / bateria 02: Excel filtrado gerado ('30_min__bateria_02__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK 30 min / bateria 02: 9/39 pontos aprovados no Lin-KK (M=13, mu=0.68)
+[INFO] 30 min / bateria 03: Excel filtrado gerado ('30_min__bateria_03__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK 30 min / bateria 03: 7/39 pontos aprovados no Lin-KK (M=13, mu=0.69)
+[ERRO] 30 min / bateria 04: pasta bateria/EIS nao encontrada
+[INFO] 0 min | bateria 02: 1 ponto(s) aprovado(s) isolado(s) removido(s) (1e+06 Hz).
+[INFO] 0 min | bateria 04: 1 ponto(s) aprovado(s) isolado(s) removido(s) (7.943e+05 Hz).
+[INFO] 1 h | bateria 02: 5 ponto(s) aprovado(s) isolado(s) removido(s) (1995 a 1585 Hz; 398.1 Hz; 251.2 a 199.5 Hz).
+[INFO] 1 h | bateria 03: 2 ponto(s) aprovado(s) isolado(s) removido(s) (251.2 a 199.5 Hz).
+[INFO] 30 min | bateria 01: 1 ponto(s) aprovado(s) isolado(s) removido(s) (199.5 Hz).
+[INFO] 30 min | bateria 02: 1 ponto(s) aprovado(s) isolado(s) removido(s) (199.5 Hz).
+[INFO] 30 min | bateria 03: 4 ponto(s) aprovado(s) isolado(s) removido(s) (1e+06 a 7.943e+05 Hz; 251.2 a 199.5 Hz).

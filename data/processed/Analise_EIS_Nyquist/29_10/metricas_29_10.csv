@@ -1,0 +1,3 @@
+﻿campanha;grupo;bateria;arquivo;n_pontos;Z'_min (Ω);Z'_max (Ω);Rs_est (Ω);método_Rs;-Z''_max (Ω);Z' no máx. de -Z'' (Ω);Z'_baixa_freq (Ω);-Z''_baixa_freq (Ω);|Z|_baixa_freq (Ω);R_baixa_freq = Z'_BF − Rs (Ω)
+29_10;0 min;bateria 01;EIS_GO_0min_bateria01_FTR_OCPestavel.xlsx;74;49,02669551583135;1327,2949444824333;62,541806535466414;extrapolação linear (4 primeiros pontos) a -Z''=0;317,75633647006964;1327,2949444824333;1327,2949444824333;317,75633647006964;1364,800703038911;1264,753137946967
+29_10;GO;bateria 02;EIS_GO_bateria02_FTR_OCPestavel.xlsx;74;64,76676049730021;460,3722561041286;67,3475393447481;extrapolação linear (4 primeiros pontos) a -Z''=0;150,7625037630415;427,0109370855929;412,56545345676767;11,38739724596956;412,722577771105;345,21791411201957

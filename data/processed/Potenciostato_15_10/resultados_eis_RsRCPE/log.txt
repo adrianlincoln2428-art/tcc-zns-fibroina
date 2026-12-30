@@ -1,0 +1,10 @@
+[INFO] 0 min - estabilizado / bateria 01: frequencia reconstruida (p = 10 pts/decada, 74 pontos, 1e+06 a 0.05012 Hz)
+[OK] Lin-KK 0 min - estabilizado / bateria 01: 7/74 pontos reprovados (M=22, mu=0.69)
+[INFO] GO / bateria 02: frequencia reconstruida (p = 10 pts/decada, 74 pontos, 1e+06 a 0.05012 Hz)
+[OK] Lin-KK GO / bateria 02: 14/74 pontos reprovados (M=21, mu=0.52)
+[INFO] GO / bateria 03: frequencia reconstruida (p = 10 pts/decada, 74 pontos, 1e+06 a 0.05012 Hz)
+[OK] Lin-KK GO / bateria 03: 14/74 pontos reprovados (M=15, mu=0.68)
+[INFO] corte global (3 espectros): 1 a 0.631 Hz; 0.3981 a 0.05012 Hz
+[OK] ajuste 0 min - estabilizado | bateria 01: Rs=143 Ω | R_ct=1.88e+03 Ω | C_dl=2.32e-06 F | α=0.42 | erro RMS=3.45 %
+[OK] ajuste GO | bateria 02: Rs=65.6 Ω | R_ct=273 Ω | C_dl=1.87e-05 F | α=0.44 | erro RMS=2.50 %
+[OK] ajuste GO | bateria 03: Rs=80.5 Ω | R_ct=205 Ω | C_dl=2.56e-05 F | α=0.30 | erro RMS=2.12 %

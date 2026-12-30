@@ -1,0 +1,31 @@
+{
+  "linkk (impedance.py)": {
+    "c": 0.7,
+    "max_M": 50,
+    "fit_type": "complex",
+    "add_cap": true
+  },
+  "limite_residuo_relativo_a_|Z|": 0.02,
+  "modo_corte_usado": "global",
+  "fracao_maioria": 0.5,
+  "min_pontos_faixa": 3,
+  "descartar_pontos_isolados": false,
+  "min_pontos": 10,
+  "circuito": "Rs + (R || CPE);  Z = Rs + 1/(1/R + Q (jw)^alpha)",
+  "ponderacao_ajuste": "residuo relativo complexo (1/|Z|), scipy least_squares (TRF), 24 chutes",
+  "FREQ_GRID": {
+    "f_max": 1000000.0,
+    "f_min": 0.05,
+    "pts_por_decada": null,
+    "ordem": "decrescente"
+  },
+  "grupos": {
+    "0 min": [
+      "bateria 01"
+    ],
+    "GO": [
+      "bateria 02",
+      "bateria 03"
+    ]
+  }
+}

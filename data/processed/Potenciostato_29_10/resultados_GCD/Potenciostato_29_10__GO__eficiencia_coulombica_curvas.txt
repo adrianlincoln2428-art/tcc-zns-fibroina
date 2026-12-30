@@ -1,0 +1,2 @@
+Potenciostato_29_10 | GO | eficiência coulômbica
+  bateria 02: cor #d62728, marcador 's', linha '-'

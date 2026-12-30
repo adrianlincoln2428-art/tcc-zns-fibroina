@@ -1,0 +1,4 @@
+[29_10] sem pasta EIS em '0 min/bateria 03'
+[29_10] sem pasta EIS em 'GO/bateria 03'
+[12_11] sem pasta EIS em '0 min/bateria 01'
+[12_11] sem pasta EIS em 'GO/bateria 02'

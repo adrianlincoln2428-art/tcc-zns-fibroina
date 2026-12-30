@@ -1,0 +1,18 @@
+[ERRO] 0 min / bateria 01: pasta bateria/EIS nao encontrada
+[ERRO] 0 min / bateria 02: pasta bateria/EIS nao encontrada
+[INFO] 0 min / bateria 03: Excel filtrado gerado ('0_min__bateria_03__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK 0 min / bateria 03: 39/39 pontos aprovados no Lin-KK (M=15, mu=0.70)
+[ERRO] 0 min / bateria 04: pasta bateria/EIS nao encontrada
+[ERRO] GO / bateria 01: pasta bateria/EIS nao encontrada
+[ERRO] GO / bateria 02: pasta bateria/EIS nao encontrada
+[INFO] GO / bateria 03: Excel filtrado gerado ('go__bateria_03__acima_3kHz.xlsx') com 39/74 pontos (f >= 0.15 kHz; freq original: reconstruida (p = 10 pts/decada, 1e+06 a 0.05012 Hz))
+[OK] Lin-KK GO / bateria 03: 24/39 pontos aprovados no Lin-KK (M=12, mu=0.64)
+[ERRO] GO / bateria 04: pasta bateria/EIS nao encontrada
+[ERRO] 1 h / bateria 01: pasta de grupo nao encontrada: '1 h'
+[ERRO] 1 h / bateria 02: pasta de grupo nao encontrada: '1 h'
+[ERRO] 1 h / bateria 03: pasta de grupo nao encontrada: '1 h'
+[ERRO] 1 h / bateria 04: pasta de grupo nao encontrada: '1 h'
+[ERRO] 30 min / bateria 01: pasta de grupo nao encontrada: '30 min'
+[ERRO] 30 min / bateria 02: pasta de grupo nao encontrada: '30 min'
+[ERRO] 30 min / bateria 03: pasta de grupo nao encontrada: '30 min'
+[ERRO] 30 min / bateria 04: pasta de grupo nao encontrada: '30 min'

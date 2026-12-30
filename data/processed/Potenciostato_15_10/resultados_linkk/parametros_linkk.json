@@ -1,0 +1,25 @@
+{
+  "linkk (impedance.py)": {
+    "c": 0.7,
+    "max_M": 50,
+    "fit_type": "complex",
+    "add_cap": true
+  },
+  "limite_residuo_relativo_a_|Z|": 0.02,
+  "criterio_passou_estrito": "nenhum ponto com |res| > limite",
+  "criterio_passou_apos_filtro": {
+    "fracao_minima_mantida": 0.8,
+    "min_pontos": 10
+  },
+  "colunas_xlsx_indice_base0": {
+    "Z'": 0,
+    "-Z''": 1,
+    "frequencia (assumida)": 2,
+    "FREQ_GRID": {
+      "f_max": 1000000.0,
+      "f_min": 0.05,
+      "pts_por_decada": null,
+      "ordem": "decrescente"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "FREQ_MIN_CORTE_HZ": 150.0,
+  "linkk (impedance.py)": {
+    "c": 0.7,
+    "max_M": 50,
+    "fit_type": "complex",
+    "add_cap": true
+  },
+  "limite_residuo_relativo_a_|Z|": 0.02,
+  "criterio": "ponto reprovado se |res_Re| ou |res_Im| > limite; so os aprovados sao mostrados",
+  "MIN_APROVADOS_CONSECUTIVOS": 3,
+  "FREQ_GRID (modo pastas)": {
+    "f_max": 1000000.0,
+    "f_min": 0.05,
+    "pts_por_decada": null,
+    "ordem": "decrescente"
+  },
+  "FREQ_GRID_AVULSOS (modo arquivos)": {
+    "f_max": 100000.0,
+    "f_min": null,
+    "pts_por_decada": 10,
+    "ordem": "decrescente"
+  },
+  "potenciostatos": [
+    {
+      "nome": "Potenciostato_15_10",
+      "label": "Sem fibroína",
+      "caminho": "C:\\Users\\adrian24009\\OneDrive - ILUM ESCOLA DE CIÊNCIA\\Área de Trabalho\\TCC\\Resultados Experimentais\\Potenciostato_15_10",
+      "marker": "o"
+    },
+    {
+      "nome": "Potenciostato_29_10",
+      "label": "Com fibroína",
+      "caminho": "C:\\Users\\adrian24009\\OneDrive - ILUM ESCOLA DE CIÊNCIA\\Área de Trabalho\\TCC\\Resultados Experimentais\\Potenciostato_29_10",
+      "marker": "^"
+    },
+    {
+      "nome": "Potenciostato_12_11",
+      "label": "Com fibroína",
+      "caminho": "C:\\Users\\adrian24009\\OneDrive - ILUM ESCOLA DE CIÊNCIA\\Área de Trabalho\\TCC\\Resultados Experimentais\\Potenciostato_12_11",
+      "marker": "^"
+    }
+  ],
+  "pares_comparativos": [
+    {
+      "pasta_saida": "15_10_vs_29_10",
+      "referencia": "Potenciostato_15_10",
+      "comparado": "Potenciostato_29_10"
+    },
+    {
+      "pasta_saida": "15_10_vs_12_11",
+      "referencia": "Potenciostato_15_10",
+      "comparado": "Potenciostato_12_11"
+    }
+  ],
+  "grupos (modo pastas)": {
+    "0 min - estabilizado": [
+      "bateria 01",
+      "bateria 02",
+      "bateria 03",
+      "bateria 04"
+    ],
+    "GO": [
+      "bateria 01",
+      "bateria 02",
+      "bateria 03",
+      "bateria 04"
+    ],
+    "1 h": [
+      "bateria 01",
+      "bateria 02",
+      "bateria 03",
+      "bateria 04"
+    ],
+    "30 min": [
+      "bateria 01",
+      "bateria 02",
+      "bateria 03",
+      "bateria 04"
+    ]
+  }
+}

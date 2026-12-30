@@ -1,0 +1,3 @@
+Potenciostato_15_10 | GO | eficiência coulômbica
+  bateria 02: cor #d62728, marcador 's', linha '-'
+  bateria 03: cor #2ca02c, marcador '^', linha '-'

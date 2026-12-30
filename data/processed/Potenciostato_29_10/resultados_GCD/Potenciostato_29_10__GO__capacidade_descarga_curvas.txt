@@ -1,0 +1,2 @@
+Potenciostato_29_10 | GO | capacidade de descarga
+  bateria 02: cor #d62728, marcador 's', linha '-'
